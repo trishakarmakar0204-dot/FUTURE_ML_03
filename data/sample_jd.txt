@@ -1,0 +1,4 @@
+We are looking for a Data Analyst with strong skills in Python, SQL, 
+and data visualization using Tableau or Power BI. The candidate should 
+have experience with Pandas, NumPy, and Machine Learning using Scikit-learn. 
+Good communication and problem solving skills are required.
